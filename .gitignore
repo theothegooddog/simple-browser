@@ -1,0 +1,11 @@
+# personal browsing data (cookies, history) - never commit
+data/
+
+.venv/
+__pycache__/
+build/
+dist/
+*.spec
+*.log
+build_assets/icon.iconset/
+.DS_Store
