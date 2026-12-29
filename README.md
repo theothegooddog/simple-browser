@@ -15,7 +15,16 @@ A tabbed web browser for macOS, written in Python with PyQt6 and Qt WebEngine (C
 - Dark mode for websites
 - Background tabs freeze after 5 minutes and free their memory after 30
 
-## Run it
+## Download
+
+Get the zip from the [latest release](https://github.com/theothegooddog/simple-browser/releases/latest),
+unzip it and move Simple Browser to your Applications folder. It needs macOS 13 or later and is built for
+Intel Macs. It should run on Apple silicon through Rosetta, but that hasn't been tested.
+
+The app isn't notarized by Apple, so macOS blocks it the first time. If you trust it, try to open it once,
+then go to System Settings > Privacy & Security and click **Open Anyway**.
+
+## Run from source
 
 You need macOS and Python 3.
 

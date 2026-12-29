@@ -55,6 +55,12 @@ for pak in locales.glob("*.pak"):
     if pak.name != "en-US.pak":
         pak.unlink()
 
+# links to the pieces removed above now point nowhere, which makes the code signature invalid
+for link in app.rglob("*"):
+    if link.is_symlink() and not link.exists():
+        link.unlink()
+
 # editing the bundle breaks PyInstaller's ad-hoc signature, so sign it again
 subprocess.run(["codesign", "--force", "--deep", "--sign", "-", str(app)], check=True, capture_output=True)
+subprocess.run(["codesign", "--verify", "--deep", "--strict", str(app)], check=True)
 print(f"pruned {before:.0f} MB -> {size_mb(app):.0f} MB, kept Qt frameworks: {', '.join(sorted(keep))}")
