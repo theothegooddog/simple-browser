@@ -1,3 +1,5 @@
+# Copyright (C) 2026 Theo The Dog (github.com/theothegooddog)
+# SPDX-License-Identifier: GPL-3.0-or-later
 """A simple tabbed web browser built on PyQt6 + Qt WebEngine (Chromium).
 
 Features: tabs, themes, persistent cookies/logins, cookie manager, bookmarks bar,

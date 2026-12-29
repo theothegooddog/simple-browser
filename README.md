@@ -64,3 +64,14 @@ The app is written to `dist/Simple Browser.app`. It is not notarized by Apple.
 Settings, bookmarks, history and cookies are stored on your Mac in
 `~/Library/Application Support/Simple Browser`. Searches go to DuckDuckGo, and the new tab
 page loads bookmark icons from DuckDuckGo's icon service.
+
+## License
+
+Copyright (C) 2026 [Theo The Dog](https://github.com/theothegooddog)
+
+Simple Browser is free software under the [GNU General Public License](LICENSE), version 3 or later.
+You can use, change and share it. If you share it or your own version, keep the copyright notice, say what
+you changed, offer the source code and use the same license. It comes with no warranty.
+
+It uses [PyQt6](https://www.riverbankcomputing.com/software/pyqt/) (GPL v3) and [Qt](https://www.qt.io/),
+including Qt WebEngine, which is based on Chromium. Those parts keep their own licenses.

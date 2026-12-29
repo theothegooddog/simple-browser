@@ -13,5 +13,6 @@ rmdir .venv/lib/python3.*/site-packages/PyQt6/Qt6/lib/QtWebEngineCore.framework/
 plist="dist/Simple Browser.app/Contents/Info.plist"
 plutil -replace CFBundleShortVersionString -string "$VERSION" "$plist"
 plutil -replace LSMinimumSystemVersion -string 13.0 "$plist"  # what Qt 6.11 needs
+cp LICENSE "dist/Simple Browser.app/Contents/Resources/LICENSE"
 .venv/bin/python build_assets/prune_bundle.py "dist/Simple Browser.app"
 echo "Built: $(pwd)/dist/Simple Browser.app"
